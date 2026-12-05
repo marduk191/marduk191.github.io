@@ -213,11 +213,12 @@ body {
   transform: translateY(-2px);
 }
 
+/* same rule as .post-featured-image: full container width, capped at 400px
+   tall — an image appears at the same size on the home page and inside the
+   post, and wide banners are never cropped */
 .post-card .post-image {
   width: 100%;
-  /* same slot as .post-featured-image (1152x400) so one image fits both */
-  aspect-ratio: 1152 / 400;
-  height: auto;
+  max-height: 400px;
   object-fit: cover;
 }
 
