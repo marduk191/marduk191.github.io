@@ -215,7 +215,9 @@ body {
 
 .post-card .post-image {
   width: 100%;
-  height: 200px;
+  /* same slot as .post-featured-image (1152x400) so one image fits both */
+  aspect-ratio: 1152 / 400;
+  height: auto;
   object-fit: cover;
 }
 
